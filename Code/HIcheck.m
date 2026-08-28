@@ -95,7 +95,7 @@ hold on;
 % 绘制理想状态 y = x 的参考对角虚线
 plot([min(H_data) max(H_data)], [min(H_data) max(H_data)] , 'r--', 'LineWidth', 2);
 xlabel('H/J', 'FontName', 'Times New Rome', 'FontSize', fs);
-ylabel('-I/J', 'FontName', 'Times New Rome', 'FontSize', fs);
+ylabel('I/J', 'FontName', 'Times New Rome', 'FontSize', fs);
 set(gca, 'FontSize', fs); 
 grid off;
 box on;
